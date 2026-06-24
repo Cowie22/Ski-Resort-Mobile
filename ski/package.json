@@ -33,7 +33,7 @@
     "react-navigation-tabs": "^2.2.0"
   },
   "devDependencies": {
-    "@babel/core": "7.4.5",
+    "@babel/core": "7.29.6",
     "@babel/preset-react": "^7.0.0",
     "@babel/runtime": "7.4.5",
     "babel-jest": "24.8.0",
